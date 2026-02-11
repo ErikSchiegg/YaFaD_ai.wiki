@@ -1,26 +1,26 @@
 # 🧠 Welcome to the YaFaD_ai Wiki
 
-**YaFaD_ai** ist eine homeostatische, KI-gesteuerte Daten-Tiering-Middleware. Sie nutzt einen PID-Controller und eine Rust-beschleunigte Verfallslogik (Lambda), um Datenmassen autonom durch verschiedene Temperatur-Zonen zu migrieren und dabei einen perfekten Goldenen Schnitt (Phi) in der Speicherverteilung aufrechtzuerhalten.
+**YaFaD_ai** is a homeostatic, AI-driven data tiering middleware. It utilizes a PID controller and Rust-accelerated decay logic (Lambda) to autonomously migrate data masses across various temperature zones, constantly maintaining a perfect Golden Ratio (Phi) in its storage distribution.
 
 ---
 
 ## 🎯 The Vision: Homeostatic Data Tiering
-Herkömmliche Speichersysteme verschieben Daten nach starren Zeitplänen (z.B. "alles älter als 30 Tage"). YaFaD_ai betrachtet Daten stattdessen als **Biomasse** in einem lebenden System. 
+Traditional storage systems usually move data based on rigid, static schedules (e.g., "move everything older than 30 days"). YaFaD_ai takes a different approach: it treats data as **biomass** within a living ecosystem. 
 
-Das System strebt kontinuierlich nach **Harmonie** (ausgedrückt durch die Annäherung an den Goldenen Schnitt). Ein intelligenter Cortex berechnet permanent die Fließgeschwindigkeit (Lambda) zwischen den heißen und kalten Speicher-Tiers, um das System im perfekten Gleichgewicht zu halten.
+The system continuously strives for **harmony** (expressed by converging towards the Golden Ratio). An intelligent Cortex constantly calculates the flow rate (Lambda) between hot and cold storage tiers to keep the entire system in perfect equilibrium.
 
 ## 🛠️ Tech Stack & Architecture
-YaFaD_ai verbindet die Stärken verschiedener Ökosysteme zu einer hochperformanten Pipeline:
-* **Go (Golang):** Das Rückgrat. Übernimmt das asynchrone Routing, die Worker-Pools und die Datenbank-Transaktionen.
-* **Rust (via FFI):** Der Cortex. Führt die komplexe, mathematische Verfallslogik und die PID-Controller-Berechnungen mit maximaler Geschwindigkeit und Speichersicherheit durch.
-* **PostgreSQL:** Die robuste Persistenzschicht für die Daten-Tiers (`t0` bis `t4` und `deep_archive`).
-* **Prometheus & Grafana:** Das Nervensystem für Observability in Echtzeit.
+YaFaD_ai combines the strengths of multiple ecosystems into a single, high-performance pipeline:
+* **Go (Golang):** The backbone. Handles asynchronous routing, worker pools, and database transactions.
+* **Rust (via FFI):** The Cortex. Executes the complex mathematical decay logic and PID controller calculations with maximum speed and memory safety.
+* **PostgreSQL:** The robust persistence layer for the data tiers (`t0` through `t4` and `deep_archive`).
+* **Prometheus & Grafana:** The nervous system for real-time observability.
 
 ---
 
 ## 📚 Wiki Navigation
 
-* 🚀 **[Getting Started / Quickstart](Getting-Started)** - Systemvoraussetzungen, Setup Wizard und der erste Start.
-* 🧠 **[Core Concepts](Core-Concepts)** - Das Tiering-Modell, Homeostasis, Lambda und die Phi-Berechnung im Detail.
-* 🏗️ **[System Architecture](System-Architecture)** - Wie Go und Rust über CGO/FFI miteinander kommunizieren.
-* 📊 **[Monitoring & Observability](Monitoring)** - Grafana-Dashboards, Metriken und das System-Puls-Tracking.
+* 🚀 **[Getting Started](Getting-Started)** - System requirements, Setup Wizard, and first launch.
+* 🧠 **[Core Concepts](Core-Concepts)** - The tiering model, homeostasis, Lambda, and Phi calculation in detail.
+* 🏗️ **[System Architecture](System-Architecture)** - How Go and Rust communicate via CGO/FFI.
+* 📊 **[Monitoring & Observability](Monitoring)** - Grafana dashboards, metrics, and system pulse tracking.
