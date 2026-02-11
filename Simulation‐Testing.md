@@ -30,3 +30,7 @@ go run main.go
 
 ### Terminal 2: The Ingress Proxy
 The proxy acts as the load balancer and entry point, routing incoming data streams securely into the ```t0``` (hot) tier.
+```bash
+# Start the API gateway / proxy layer
+go run proxy.go
+```
