@@ -48,3 +48,14 @@ Finally, we apply pressure to the system. The simulator acts as thousands of con
 # Generate artificial load to trigger the homeostatic response
 go run user_simulator.go
 ```
+
+### 📊 Observing the Results
+Once the User Simulator begins pumping data into t0, the system's equilibrium will violently shift.
+
+Switch to your Grafana Control Center. You will immediately see:
+
+The Logs/sec spiking as the proxy handles the load.
+
+The Biomass Tiers graph showing t0 rapidly filling (Red line), while the Decay Worker begins bleeding data into t1 (Orange line) based on the Cortex's instructions.
+
+The Phi Deviation graph reacting as the PID controller aggressively adjusts the flow rate to pull the chaotic system back into harmony.
