@@ -26,3 +26,7 @@ This initializes the Rust Cortex, the PID controller, and the Setup Wizard.
 ```bash
 # Start the core router and complete the Negotiation Procedure
 go run main.go
+```
+
+### Terminal 2: The Ingress Proxy
+The proxy acts as the load balancer and entry point, routing incoming data streams securely into the ```t0``` (hot) tier.
