@@ -34,3 +34,17 @@ The proxy acts as the load balancer and entry point, routing incoming data strea
 # Start the API gateway / proxy layer
 go run proxy.go
 ```
+
+### Terminal 3: The Decay Worker
+This is the background processor. It continuously polls the Cortex for the current Lambda value and physically migrates the biomass (database rows) from ```t0``` -> ```t1``` -> ```t2```, all the way down to the ```deep_archive```.
+```bash
+# Start the asynchronous migration engine
+go run decay_worker.go
+```
+
+### Terminal 4: The User Simulator
+Finally, we apply pressure to the system. The simulator acts as thousands of concurrent users, hammering the proxy with data inserts to spike the biomass in ```t0```.
+```bash
+# Generate artificial load to trigger the homeostatic response
+go run user_simulator.go
+```
