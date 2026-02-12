@@ -10,12 +10,15 @@ Running the full simulation requires orchestrating four separate components in p
 
 Before the data flows, the core engine must establish the physical boundaries of its environment. When you start the core (`main.go`), the system initiates an interactive Setup Wizard. This is the **Resource Negotiation Phase**:
 
+![alt](<img width="2199" height="718" alt="simulation_negociation" src="https://github.com/user-attachments/assets/e5bd2c15-11d1-480a-984a-c2612ac8c0b5" />)
+
 1. **State Reset:** The system prompts `❓ Flush tables? [y/N]`. Typing `y` truncates all PostgreSQL tables (`t0` through `deep_archive`), ensuring a clean slate for the Grafana visualizer.
 2. **Capacity Declaration:** The wizard requests the maximum storage capacities for your hot and warm tiers.
 3. **Homeostatic Target Lock:** Based on the provided capacities, the Rust Cortex calculates the theoretical maximum biomass and establishes the baseline **Target Phi** (the perfect ratio it will strive to maintain). 
 4. **Lambda Initialization:** The PID controller sets the initial flow velocity (Lambda) to prepare for incoming data pressure.
 
 ---
+<img width="2199" height="718" alt="simulation_negociation" src="https://github.com/user-attachments/assets/ef3bfc5b-24b2-4ba9-afc0-5837c635b78e" />
 
 ## 🚀 Running the Simulation Suite
 
@@ -39,7 +42,7 @@ go run proxy.go
 This is the background processor. It continuously polls the Cortex for the current Lambda value and physically migrates the biomass (database rows) from ```t0``` -> ```t1``` -> ```t2```, all the way down to the ```deep_archive```.
 ```bash
 # Start the asynchronous migration engine
-go run decay_worker.go
+go run fractal_decay.go
 ```
 
 ### Terminal 4: The User Simulator
