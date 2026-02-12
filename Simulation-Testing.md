@@ -10,7 +10,7 @@ Running the full simulation requires orchestrating four separate components in p
 
 Before the data flows, the core engine must establish the physical boundaries of its environment. When you start the core (`main.go`), the system initiates an interactive Setup Wizard. This is the **Resource Negotiation Phase**:
 
-![alt](<img width="2199" height="718" alt="simulation_negociation" src="https://github.com/user-attachments/assets/e5bd2c15-11d1-480a-984a-c2612ac8c0b5" />)
+<img width="2199" height="718" alt="simulation_negociation" src="https://github.com/user-attachments/assets/ef3bfc5b-24b2-4ba9-afc0-5837c635b78e" />
 
 1. **State Reset:** The system prompts `❓ Flush tables? [y/N]`. Typing `y` truncates all PostgreSQL tables (`t0` through `deep_archive`), ensuring a clean slate for the Grafana visualizer.
 2. **Capacity Declaration:** The wizard requests the maximum storage capacities for your hot and warm tiers.
@@ -18,7 +18,7 @@ Before the data flows, the core engine must establish the physical boundaries of
 4. **Lambda Initialization:** The PID controller sets the initial flow velocity (Lambda) to prepare for incoming data pressure.
 
 ---
-<img width="2199" height="718" alt="simulation_negociation" src="https://github.com/user-attachments/assets/ef3bfc5b-24b2-4ba9-afc0-5837c635b78e" />
+
 
 ## 🚀 Running the Simulation Suite
 
